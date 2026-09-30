@@ -4,7 +4,7 @@
   <strong>AI Engineer & Data Scientist</strong>
 </p>
 
-🎓 Master of Science (MS) in AI & ML @ Purdue University (in progress)<br>
+🎓 Master of Science (MS) in AI & ML @ Purdue University<br>
 📐 Bachelor of Mathematics (BMath) in Statistics @ Carleton University<br>
 🌍 Based in Toronto, Canada
 
